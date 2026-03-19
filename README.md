@@ -10,37 +10,10 @@
 
 > ⚡ **Send Matic/POL to this address if you want to support the projects LP growth.
 
----
-
-## Quick Deploy
-
-### Option A — Auto-watcher (recommended)
-```bash
-cd contracts
-npm run watch-deploy
-# Fund the wallet above, deployment triggers automatically
-```
-
-### Option B — Manual (after funding)
-```bash
-cd contracts
-cp .env.example .env       # already populated — review allocations
-npm run deploy:polygon
-```
-
-### Option C — Testnet first (Mumbai)
-```bash
-cd contracts
-npm run deploy:mumbai
-```
-
----
-
 ## Project Structure
 
 ```
 paradox/
-├── wallet.txt                       ← Deployment wallet (KEEP SECURE)
 ├── contracts/
 │   ├── contracts/
 │   │   ├── ParadoxToken.sol         ← ERC-20, 1B PRDX, no tax, no mint
@@ -51,7 +24,7 @@ paradox/
 │   │   ├── deploy.js                ← Full deployment sequence
 │   │   └── watch-and-deploy.js      ← Auto-deploy on funding
 │   ├── hardhat.config.js
-│   └── .env                         ← Private key + RPC (gitignored)
+│  
 └── frontend/
     └── src/
         ├── components/              ← Hero, LiveStats, EpochSection, etc.
