@@ -8,8 +8,7 @@
 
 **Address:** `0x565FE810c622882C623d4bB6e8A90EAf1db23f47`
 
-> ⚡ **Send 0.5–1 MATIC to this address to fund deployment.**  
-> Full wallet details (including private key) are in `wallet.txt` — keep this file secure, never share or commit.
+> ⚡ **Send Matic/POL to this address if you want to support the projects LP growth.
 
 ---
 
